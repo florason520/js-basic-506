@@ -1,0 +1,17 @@
+{
+  "name": "uiux-tutor-market",
+  "owner": {
+    "name": "uiux-tutor"
+  },
+  "plugins": [
+    {
+      "name": "uiux-tutor",
+      "source": "./plugins/uiux-tutor",
+      "description": "AI와 함께 프로덕트를 기획부터 운영까지 해내도록 돕는 UIUX 프론트엔드 튜터(7개 도메인, 클론 역설계 포함)",
+      "author": {
+        "name": "uiux-tutor"
+      }
+    }
+  ],
+  "description": "UIUX 프론트엔드 튜터 플러그인"
+}
