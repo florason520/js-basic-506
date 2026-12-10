@@ -10,8 +10,6 @@
 | --- | --- | --- | --- |
 | J0 | JS 연결, 콘솔 찍어 보기 | `<script defer>`, `console.log`, 변수, 자료형 | `js/main.js` |
 | J1 | 언어 선택 목록 열고 닫기 | 요소 찾기(`querySelector`), 클릭 이벤트, `classList` | 헤더 유틸 |
-| J0 | JS 연결, 콘솔 찍어 보기 | `<script defer>`, `console.log`, 변수, 자료형 | `js/script.js` ✅ 확인만 (2026-12-09, 1부에서 모달·Swiper JS 작성) |
-| J1 | 언어 선택 목록 열고 닫기 | 요소 찾기(`querySelector`), 클릭 이벤트, `classList` | 헤더 유틸 🔄 (원본 확인 2026-12-09: `.language_wrap`에 `active` 토글, 바깥 클릭·포커스 아웃 시 닫힘 — `common_new.js`) |
 | J2 | 하위 메뉴(depth2) 열고 닫기 | 여러 요소 다루기(`querySelectorAll`, 반복문), `aria-expanded` | 헤더 메뉴 |
 | J3 | 히어로 슬라이드 | **Swiper 연결과 옵션** (1부에서 미뤄 둔 값들) | 히어로 |
 | J4 | 다른 슬라이드 영역 | Swiper 옵션 재사용, 함수 만들기 | 코스·축제·이벤트 등 |
@@ -39,14 +37,17 @@
 ## 폴더 구조 (J0에서 만들어요)
 
 ```
-css-basic/
-├ clone-exercise.html
+js-basic/
+├ index.html
 ├ css/
 │ ├ reset.css
 │ ├ tokens.css
-│ └ clone-exercise.css
+│ ├ components.css
+│ ├ style.css
+│ └ swiper.css
 ├ js/
-│ └ main.js          ← J0에서 새로 만들어요
+│ ├ script.js        ← 공통 스크립트
+│ └ sw*.js           ← 영역별 Swiper (9개)
 └ data/
   └ promo-banner.json
 ```
