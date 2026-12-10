@@ -8,8 +8,6 @@
 
 | 단계 | 움직이게 할 것 | 핵심 개념 | 쓰는 곳 |
 | --- | --- | --- | --- |
-| J0 | JS 연결, 콘솔 찍어 보기 | `<script defer>`, `console.log`, 변수, 자료형 | `js/main.js` |
-| J1 | 언어 선택 목록 열고 닫기 | 요소 찾기(`querySelector`), 클릭 이벤트, `classList` | 헤더 유틸 |
 | J0 | JS 연결, 콘솔 찍어 보기 | `<script defer>`, `console.log`, 변수, 자료형 | `js/script.js` ✅ 확인만 (2026-12-09, 1부에서 모달·Swiper JS 작성) |
 | J1 | 언어 선택 목록 열고 닫기 | 요소 찾기(`querySelector`), 클릭 이벤트, `classList` | 헤더 유틸 🔄 (원본 확인 2026-12-09: `.language_wrap`에 `active` 토글, 바깥 클릭·포커스 아웃 시 닫힘 — `common_new.js`) |
 | J2 | 하위 메뉴(depth2) 열고 닫기 | 여러 요소 다루기(`querySelectorAll`, 반복문), `aria-expanded` | 헤더 메뉴 |
