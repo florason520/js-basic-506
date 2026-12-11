@@ -1968,7 +1968,6 @@ button:focus-visible {
   display: none;
 }
 .modal.close {
-  display: none;
   /* display: none; */
 }
 .modal-inner {
